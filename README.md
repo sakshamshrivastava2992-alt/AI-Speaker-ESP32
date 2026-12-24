@@ -1,1 +1,1 @@
-# AI-Speaker-ESP32
+# An ESP-32 AI Speaker Project 
